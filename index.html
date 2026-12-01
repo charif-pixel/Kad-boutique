@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kad’Boutique · L’élégance est à votre portée</title>
+<meta name="description" content="Bazins, tuniques et tapis personnalisés à Abidjan. Livraison sous 24 h. Commande par WhatsApp. Paiement Wave, Orange Money ou espèces.">
+<meta name="theme-color" content="#6b0f24">
+<meta property="og:title" content="Kad’Boutique · Abidjan"><meta property="og:image" content="/img/logo.png">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Dancing+Script:wght@600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--w:#6b0f24;--w2:#8a1b38;--g:#c9a24b;--c:#fbf3ef;--c2:#f4e4dd;--t:#2b1218;--m:#7a5a61;--card:#fff;--r:22px}
+@media(prefers-color-scheme:dark){:root{--c:#fbf3ef}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--c);color:var(--t);padding-bottom:86px;line-height:1.55}
+h1,h2,h3{font-family:'Playfair Display',serif;color:var(--w);line-height:1.15}
+.sc{font-family:'Dancing Script',cursive;color:var(--w2);font-size:1.5rem}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+img{max-width:100%;display:block}
+.top{background:var(--w);color:#fff;text-align:center;font-size:.8rem;padding:8px 12px}
+header{position:sticky;top:0;z-index:20;background:rgba(251,243,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--c2)}
+.hd{max-width:1180px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top,0px))}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-weight:700;color:var(--w);font-size:1.3rem;margin-right:auto}
+.brand img{width:42px;height:42px}
+nav.dk{display:none;gap:22px;font-weight:500}nav.dk a:hover,nav.dk a.on{color:var(--w2);text-decoration:underline;text-decoration-color:var(--g);text-underline-offset:6px}
+.ic{position:relative;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:1.15rem}.ic:hover{background:var(--c2)}
+.bd{position:absolute;top:0;right:0;background:var(--w);color:#fff;font-size:.65rem;min-width:17px;height:17px;border-radius:9px;display:grid;place-items:center}
+#sb{display:none;max-width:1180px;margin:auto;padding:0 16px 12px}#sb.o{display:block}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border-radius:14px;border:1px solid #e3cfc8;background:#fff;color:var(--t)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--g)}
+main{max-width:1180px;margin:auto;padding:0 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--w);color:#fff;padding:13px 24px;border-radius:999px;font-weight:700}
+.btn:hover{background:var(--w2)}.btn.l{background:#fff;color:var(--w);border:1px solid var(--c2)}.btn.wa{background:#1f9d55}
+.hero{display:grid;gap:24px;padding:32px 0;align-items:center}
+.hero .lg{width:min(260px,60vw);margin:auto;filter:drop-shadow(0 12px 30px rgba(107,15,36,.3))}
+.hero h1{font-size:clamp(2.2rem,7vw,3.8rem)}.hero p{color:var(--m);margin:12px 0 20px;max-width:520px}
+.row{display:flex;gap:10px;flex-wrap:wrap}.pill{background:#fff;border:1px solid var(--c2);padding:6px 14px;border-radius:999px;font-size:.82rem;color:var(--w)}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;background:#fff;padding:14px;border-radius:var(--r);box-shadow:0 8px 30px rgba(107,15,36,.08);margin:10px 0 30px}
+.cats a{text-align:center;padding:10px 4px;border-radius:16px;font-size:.88rem;font-weight:500;color:var(--w)}.cats a:hover{background:var(--c2)}.cats b{display:block;font-size:1.7rem}
+section{padding:26px 0}.st{text-align:center;margin-bottom:22px}.st h2{font-size:clamp(1.7rem,5vw,2.4rem)}.st p{color:var(--m)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.pc{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:0 6px 24px rgba(107,15,36,.07);display:flex;flex-direction:column}
+.pi{position:relative;aspect-ratio:4/5;display:block}.pi img{width:100%;height:100%;object-fit:cover}
+.hb{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--w);box-shadow:0 2px 8px #0002}
+.tag{position:absolute;top:10px;left:10px;background:var(--w);color:#fff;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.pb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}.pb h3{font-size:1rem}.pr{font-weight:700;color:var(--w2)}.pr s{color:var(--m);font-weight:400;font-size:.85rem;margin-left:6px}
+.pb .btn{margin-top:auto;padding:10px;font-size:.88rem}
+.feat{display:grid;gap:14px}.feat div{background:#fff;border-radius:var(--r);padding:20px;border:1px solid var(--c2)}.feat b{display:block;font-family:'Playfair Display',serif;color:var(--w);font-size:1.1rem}.feat span{color:var(--m);font-size:.92rem}
+.cta{background:linear-gradient(135deg,var(--w),#3d0814);color:#fff;border-radius:28px;padding:34px 24px;display:grid;gap:12px}.cta h2{color:#fff}.cta .sc{color:var(--g)}.cta ul{list-style:none;padding:0;display:grid;gap:8px}.cta .btn{background:#fff;color:var(--w);justify-self:start}
+.rv{display:grid;gap:14px}.rc{background:#fff;border-radius:var(--r);padding:20px;border:1px solid var(--c2)}.rc .s{color:var(--g);letter-spacing:2px}.rc q{display:block;margin:8px 0;quotes:none;font-style:italic}.rc small{color:var(--m)}
+.mq{overflow:hidden;white-space:nowrap;background:var(--c2);padding:12px 0;margin:10px -16px;font-family:'Dancing Script',cursive;font-size:1.3rem;color:var(--w)}.mq span{display:inline-block;animation:mq 22s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}.bar select{width:auto;flex:1;min-width:130px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px}.chips a{white-space:nowrap;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--c2);font-size:.9rem}.chips a.on{background:var(--w);color:#fff}
+.pd{display:grid;gap:24px;padding:20px 0}.pd .pi{border-radius:var(--r);overflow:hidden;aspect-ratio:1}.pd h1{font-size:2rem}.pd .pr{font-size:1.5rem;margin:6px 0 10px}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}.opts button{padding:8px 16px;border-radius:12px;border:1px solid #e3cfc8;background:#fff}.opts button.on{background:var(--w);color:#fff;border-color:var(--w)}
+.qty{display:inline-flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--c2);border-radius:999px;padding:4px 8px}.qty button{width:32px;height:32px;border-radius:50%;font-size:1.2rem}
+.pg{padding:20px 0 10px;max-width:760px;margin:auto}.pg h1{font-size:2.2rem;margin-bottom:12px}.pg h3{margin:18px 0 4px;font-size:1.15rem}.pg p,.pg li{color:var(--m)}.pg ul{padding-left:20px}
+details{background:#fff;border:1px solid var(--c2);border-radius:16px;padding:14px 16px;margin-bottom:10px}summary{font-weight:700;color:var(--w);cursor:pointer}details p{margin-top:8px;color:var(--m)}
+form{display:grid;gap:12px}label{font-weight:500;font-size:.9rem;display:grid;gap:6px}
+.box{background:#fff;border-radius:var(--r);padding:20px;border:1px solid var(--c2)}
+.two{display:grid;gap:20px}
+.ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--c2)}.ci img{width:64px;height:64px;border-radius:12px;object-fit:cover}.ci small{color:var(--m)}
+.tt{display:flex;justify-content:space-between;padding:4px 0}.tt.b{font-weight:700;font-size:1.15rem;color:var(--w)}
+#dr{position:fixed;inset:0;z-index:50;display:none}#dr.o{display:block}#dr .bg{position:absolute;inset:0;background:#0007}
+#dr aside{position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);background:var(--c);padding:20px;overflow:auto;display:flex;flex-direction:column;gap:6px}
+.tab{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:30;background:#fff;border-radius:26px;box-shadow:0 8px 30px rgba(107,15,36,.2);display:flex;justify-content:space-around;padding:8px}
+.tab a{display:grid;justify-items:center;font-size:.7rem;padding:6px 10px;border-radius:16px;color:var(--m);position:relative}.tab a b{font-size:1.2rem;font-weight:400}.tab a.on{background:var(--c2);color:var(--w)}
+footer{background:var(--w);color:#f3dfe4;margin-top:40px;padding:36px 16px 20px}.fi{max-width:1180px;margin:auto;display:grid;gap:24px}footer h3{color:#fff;font-size:1.1rem;margin-bottom:8px}footer a{display:block;padding:3px 0;opacity:.85}footer a:hover{opacity:1;color:var(--g)}footer .lg{display:flex;gap:10px;align-items:center}footer img{width:54px}
+.soc{display:flex;gap:10px;flex-wrap:wrap}.soc a{border:1px solid #fff4;border-radius:999px;padding:7px 14px;display:inline-block}
+.cp{max-width:1180px;margin:20px auto 0;border-top:1px solid #fff2;padding-top:14px;font-size:.82rem;opacity:.8}
+.ph{background:var(--c2);padding:3px 3px;border-radius:8px;display:inline-block}
+.empty{text-align:center;padding:50px 10px;color:var(--m)}
+.wf{position:fixed;right:14px;bottom:100px;z-index:25;width:54px;height:54px;border-radius:50%;background:#1f9d55;color:#fff;display:grid;place-items:center;font-size:1.5rem;box-shadow:0 6px 20px #0004}
+#toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:var(--t);color:#fff;padding:10px 20px;border-radius:999px;z-index:60;opacity:0;transition:.3s;pointer-events:none}#toast.o{opacity:1}
+@media(min-width:760px){body{padding-bottom:0}.tab{display:none}nav.dk{display:flex}.hero{grid-template-columns:1.1fr 1fr}.grid{grid-template-columns:repeat(4,1fr)}.feat{grid-template-columns:repeat(4,1fr)}.rv{grid-template-columns:repeat(3,1fr)}.pd,.two{grid-template-columns:1fr 1fr}.cta{grid-template-columns:1.2fr 1fr;padding:48px}.fi{grid-template-columns:1.4fr 1fr 1fr 1.2fr}.cats{grid-template-columns:repeat(3,1fr)}.wf{bottom:24px}#toast{bottom:30px}}
+</style></head><body>
+<div class="top">Livraison à Abidjan sous 24 h · Wave · Orange Money · Espèces</div>
+<header><div class="hd"><a class="brand" href="#/"><img src="/img/logo.png" alt="Logo Kad’Boutique">Kad’Boutique</a>
+<nav class="dk" id="nv"></nav>
+<button class="ic" id="sbt" aria-label="Rechercher">🔍</button><a class="ic" href="#/favoris" aria-label="Favoris">♡<span class="bd" id="fb">0</span></a><button class="ic" id="cbt" aria-label="Panier">👜<span class="bd" id="cb">0</span></button></div>
+<div id="sb"><input id="si" type="search" placeholder="Rechercher un bazin, une tunique, un tapis…"></div></header>
+<main id="app"></main>
+<footer><div class="fi"><div><div class="lg"><img src="/img/logo.png" alt=""><h3 style="margin:0">Kad’Boutique</h3></div><p style="margin-top:10px">L’élégance est à votre portée. Bazins, tuniques et tapis personnalisés, depuis Abidjan.</p></div>
+<div><h3>La maison</h3><a href="#/">Accueil</a><a href="#/boutique">Boutique</a><a href="#/sur-mesure">Sur mesure</a><a href="#/a-propos">Notre histoire</a><a href="#/avis">Avis clients</a></div>
+<div><h3>Besoin d’aide ?</h3><a href="#/contact">Contact</a><a href="#/faq">Questions fréquentes</a><a href="#/livraison">Livraison</a><a href="#/retours">Échanges & retours</a><a href="#/entretien">Entretien</a></div>
+<div><h3>Suivez-nous</h3><div class="soc"><a href="https://www.instagram.com/kad_boutique_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@kadboutique" target="_blank" rel="noopener">TikTok</a><a href="https://web.facebook.com/kadboutiqueci/" target="_blank" rel="noopener">Facebook</a></div><p style="margin-top:12px">Paiement : Wave, Orange Money, espèces à la livraison.</p></div></div>
+<div class="cp">© 2026 Kad’Boutique · Abidjan, Côte d’Ivoire · by Luxury Groups</div></footer>
+<a class="wf" id="wf" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<nav class="tab" id="tb"></nav>
+<div id="dr"><div class="bg" id="dbg"></div><aside id="da"></aside></div><div id="toast"></div>
+<script>
+const WA='2250778553614',$=s=>document.querySelector(s),fmt=n=>n.toLocaleString('fr-FR').replace(/\u202f/g,' ')+' FCFA';
+const CATS={bazins:['Bazins','👗','Bazins riches et brodés, hommes et femmes'],tuniques:['Tuniques','👘','Élégantes, confortables, finitions soignées'],tapis:['Tapis personnalisés','🧶','Votre prénom, vos couleurs, votre style']};
+const P=[
+['bazin-riche-bordeaux','Bazin Riche Bordeaux','bazins',35000,40000,'Best-seller','Bazin riche d’une qualité supérieure, broderies fines au col et aux manches. Coupe soignée, finitions impeccables.','#6b0f24'],
+['bazin-royal-dore','Bazin Royal Doré','bazins',45000,0,'Nouveau','Bazin teinté de reflets dorés, idéal pour mariages et grandes cérémonies. Vendu avec pagne assorti.','#b8892e'],
+['bazin-femme-emeraude','Ensemble Bazin Émeraude','bazins',38000,0,'','Ensemble bazin pour femme : haut brodé et pagne coordonné. Élégance et confort au quotidien.','#14604a'],
+['bazin-homme-prestige','Bazin Homme Prestige','bazins',32000,36000,'','Tenue complète pour homme : boubou, pantalon assorti, broderie au col. Tissu doux qui tombe parfaitement.','#2b3a67'],
+['tunique-brodee-ivoire','Tunique Brodée Ivoire','tuniques',18000,0,'Best-seller','Tunique légère et raffinée, broderies tonales. À porter en toute occasion, du bureau à la fête.','#a58a6a'],
+['tunique-homme-noire','Tunique Homme Noire','tuniques',15000,0,'','Tunique homme au col mao, coupe droite, tissu respirant parfait pour le climat d’Abidjan.','#2b2024'],
+['tunique-wax-sunset','Tunique Wax Sunset','tuniques',16500,19000,'','Tunique en wax aux couleurs chaudes, manches évasées. Pièce vitaminée pour sublimer votre silhouette.','#c4561f'],
+['tunique-femme-prune','Tunique Femme Prune','tuniques',20000,0,'Nouveau','Tunique fluide aux détails dorés, longueur mi-cuisse. Se porte avec pantalon ou jupe.','#5c1a4a'],
+['tapis-prenom','Tapis Prénom Personnalisé','tapis',25000,0,'Sur mesure','Tapis moelleux avec le prénom de votre choix, couleurs au choix. Le cadeau idéal pour une chambre ou un salon.','#8a1b38'],
+['tapis-salon-berbere','Tapis Salon Motif Berbère','tapis',40000,45000,'','Grand tapis de salon aux motifs géométriques, personnalisable dans vos couleurs. Doux et résistant.','#7a5a3a'],
+['tapis-priere','Tapis de Prière Brodé','tapis',12000,0,'','Tapis de prière personnalisé avec prénom ou message brodé. Épais, confortable, livré en coffret.','#2f5d62'],
+['tapis-logo','Tapis Logo / Message','tapis',30000,0,'Sur mesure','Votre logo, votre citation ou votre motif en tapis. Idéal pour boutiques, salons de coiffure et cadeaux.','#3d0814']
+].map(a=>({id:a[0],n:a[1],c:a[2],p:a[3],o:a[4],tag:a[5],d:a[6],col:a[7]}));
+const ZONES=[['Cocody, Plateau, Marcory, Treichville, Koumassi, Port-Bouët',1500],['Yopougon, Abobo, Adjamé, Attécoubé, Bingerville, Anyama, Songon',2000],['Expédition hors Abidjan (frais confirmés sur WhatsApp)',2000]];
+const SIZES={bazins:['S','M','L','XL','XXL','Sur mesure'],tuniques:['S','M','L','XL','XXL'],tapis:['60×90 cm','80×120 cm','120×170 cm','160×230 cm','Autre (à préciser)']};
+const REV=[['Aïcha Kouamé','Cocody','Mon bazin est juste magnifique 😍❤️ La qualité du tissu, les finitions, tout est impeccable. Je suis vraiment satisfaite de mon achat !'],['Yao Konan','Yopougon','J’ai reçu ma tunique et franchement, elle est encore plus belle en réalité ! Très bonne qualité et très belle finition. Merci beaucoup 🥰👏🏽'],['Fatoumata Coulibaly','Abobo','Mon tapis personnalisé est magnifique ! Le rendu est exactement dans le style que je voulais. Très beau travail, je recommande 😍❤️'],['Grâce N’Dri','Marcory','Le sac à main est trop beau 😍🥰 Il est élégant, pratique et de très bonne qualité. Je suis totalement satisfaite !'],['Ibrahim Bamba','Koumassi','J’ai commandé une tunique et je suis vraiment satisfait. La qualité est au rendez-vous, le modèle est classe et la taille est parfaite. Je vais encore commander ! 🔥']];
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let cart=ld('kc',[]),fav=ld('kf',[]),sel={};
+const img=p=>{const s=`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='${p.col}'/><stop offset='1' stop-color='#1a0309'/></linearGradient></defs><rect width='400' height='500' fill='url(#g)'/><circle cx='200' cy='210' r='96' fill='none' stroke='#c9a24b' stroke-width='3'/><text x='200' y='238' font-size='80' text-anchor='middle' fill='#c9a24b' font-family='cursive'>${p.n[0]}</text><text x='200' y='400' font-size='22' text-anchor='middle' fill='#fff' opacity='.85' font-family='serif'>Kad’Boutique</text></svg>`;return 'data:image/svg+xml,'+encodeURIComponent(s)};
+const pic=p=>p.img||img(p);
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('o');setTimeout(()=>t.classList.remove('o'),1800)};
+const wal=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const NAV=[['/','Accueil','🏠'],['/boutique','Boutique','🛍'],['/sur-mesure','Sur mesure','✂️'],['/favoris','Favoris','♡'],['/avis','Avis','⭐'],['/contact','Contact','✉️']];
+const cnt=()=>cart.reduce((a,i)=>a+i.q,0);
+function chrome(path){$('#nv').innerHTML=NAV.filter(n=>n[0]!='/favoris').map(n=>`<a href="#${n[0]}" class="${path==n[0]?'on':''}">${n[1]}</a>`).join('');
+$('#tb').innerHTML=NAV.slice(0,4).map(n=>`<a href="#${n[0]}" class="${path==n[0]?'on':''}"><b>${n[2]}</b>${n[1]}</a>`).join('')+`<a href="javascript:openCart()"><b>👜</b>Panier</a>`;
+$('#fb').textContent=fav.length;$('#cb').textContent=cnt();$('#wf').href=wal('Bonjour Kad’Boutique, j’aimerais un renseignement.')}
+const card=p=>`<article class="pc"><a class="pi" href="#/produit/${p.id}"><img loading="lazy" src="${pic(p)}" alt="${p.n}">${p.tag?`<span class="tag">${p.tag}</span>`:''}<button class="hb" aria-label="Favori" onclick="event.preventDefault();tf('${p.id}')">${fav.includes(p.id)?'♥':'♡'}</button></a><div class="pb"><small style="color:var(--m)">${CATS[p.c][0]}</small><h3><a href="#/produit/${p.id}">${p.n}</a></h3><div class="pr">${fmt(p.p)}${p.o?`<s>${fmt(p.o)}</s>`:''}</div><button class="btn" onclick="add('${p.id}')">Ajouter au panier</button></div></article>`;
+function tf(id){fav=fav.includes(id)?fav.filter(x=>x!=id):[...fav,id];sv('kf',fav);route();toast(fav.includes(id)?'Ajouté aux favoris ♥':'Retiré des favoris')}
+function add(id,opt='',note='',q=1){const k=id+'|'+opt+'|'+note,i=cart.find(x=>x.k==k);i?i.q+=q:cart.push({k,id,opt,note,q});sv('kc',cart);chrome(cur);toast('Ajouté au panier ✓')}
+const sub=()=>cart.reduce((a,i)=>a+i.q*P.find(p=>p.id==i.id).p,0);
+function openCart(){const d=$('#da');d.innerHTML=`<div class="row" style="justify-content:space-between;align-items:center"><h2>Votre panier</h2><button class="ic" onclick="closeCart()">✕</button></div>`+(cart.length?cart.map((i,x)=>{const p=P.find(p=>p.id==i.id);return`<div class="ci"><img src="${pic(p)}" alt=""><div><b>${p.n}</b><br><small>${[i.opt,i.note].filter(Boolean).join(' · ')}</small><div class="qty" style="margin-top:6px"><button onclick="qt(${x},-1)">−</button>${i.q}<button onclick="qt(${x},1)">+</button></div></div><b>${fmt(p.p*i.q)}</b></div>`}).join('')+`<div class="tt b" style="margin-top:12px"><span>Sous-total</span><span>${fmt(sub())}</span></div><small style="color:var(--m)">Frais de livraison (1 500 ou 2 000 FCFA) ajoutés à l’étape suivante.</small><a class="btn" style="margin-top:12px" href="#/commande" onclick="closeCart()">Commander</a>`:`<div class="empty"><h3>Votre panier est vide</h3><p>Nos pièces partent vite. Découvrez la collection.</p><br><a class="btn" href="#/boutique" onclick="closeCart()">Voir la boutique</a></div>`);$('#dr').classList.add('o')}
+const closeCart=()=>$('#dr').classList.remove('o');
+function qt(x,d){cart[x].q+=d;if(cart[x].q<1)cart.splice(x,1);sv('kc',cart);chrome(cur);openCart();if(location.hash.startsWith('#/commande'))route()}
+let cur='/';
+const A=h=>$('#app').innerHTML=h;
+const stars='<span class="s">★★★★★</span>';
+const revCard=r=>`<div class="rc">${stars} <b>${r[0]}</b><br><small>📍 ${r[1]}</small><q>« ${r[2]} »</q></div>`;
+const pages={
+'/'(){A(`<section class="hero"><div><span class="sc">L’élégance est à votre portée</span><h1>Bazins, tuniques &amp; tapis qui vous ressemblent</h1><p>Des pièces choisies avec soin à Abidjan. Commandez en quelques clics, nous vous livrons sous 24 h.</p><div class="row"><a class="btn" href="#/boutique">Découvrir la boutique →</a><a class="btn l" href="#/sur-mesure">✂️ Mon tapis sur mesure</a></div><div class="row" style="margin-top:16px"><span class="pill">Livré sous 24 h</span><span class="pill">Wave · Orange Money</span><span class="pill">Qualité premium</span></div></div><img class="lg" src="/img/logo.png" alt="Kad’Boutique"></section>
+<div class="cats">${Object.entries(CATS).map(([k,v])=>`<a href="#/boutique?cat=${k}"><b>${v[1]}</b>${v[0]}</a>`).join('')}</div>
+<section><div class="st"><h2>Nos créations</h2><p>Les pièces que nos clients s’arrachent cette saison</p></div><div class="grid">${P.filter(p=>p.tag).slice(0,4).map(card).join('')}</div><p style="text-align:center;margin-top:20px"><a class="btn l" href="#/boutique">Voir toute la collection</a></p></section>
+<section><div class="st"><h2>Pourquoi choisir Kad’Boutique ?</h2></div><div class="feat"><div><b>Qualité premium</b><span>Tissus nobles, finitions soignées, faits pour durer.</span></div><div><b>Sur mesure</b><span>Votre taille, vos couleurs, votre prénom sur vos tapis.</span></div><div><b>Livraison 24 h</b><span>Partout à Abidjan, expédition possible ailleurs.</span></div><div><b>Paiement simple</b><span>Wave, Orange Money ou espèces à la livraison.</span></div></div></section>
+<div class="mq"><span>Bazins ♡ Tuniques ♡ Tapis personnalisés ♡ Livraison 24 h ♡ Wave ♡ Orange Money ♡ Bazins ♡ Tuniques ♡ Tapis personnalisés ♡ Livraison 24 h ♡ Wave ♡ Orange Money ♡</span></div>
+<section><div class="cta"><div><span class="sc">Une idée en tête ?</span><h2>Création sur mesure</h2><p>Décrivez la pièce ou le tapis dont vous rêvez. Nous le réalisons à votre goût.</p></div><div><ul><li>✔ Choisissez votre modèle et vos couleurs</li><li>✔ Donnez vos mesures, on s’occupe du reste</li><li>✔ Devis gratuit sous 24 h, sans engagement</li></ul><br><a class="btn" href="#/sur-mesure">Demander ma création →</a></div></div></section>
+<section><div class="st"><h2>Ce qu’en disent nos clients</h2><p>Leur sourire, notre plus belle récompense</p></div><div class="rv">${REV.slice(0,3).map(revCard).join('')}</div><p style="text-align:center;margin-top:20px"><a class="btn l" href="#/avis">Lire tous les avis</a></p></section>`)},
+'/boutique'(q){const cat=q.get('cat')||'',s=(q.get('q')||'').toLowerCase(),so=q.get('sort')||'',mx=+q.get('max')||0;
+let l=P.filter(p=>(!cat||p.c==cat)&&(!s||(p.n+p.d+CATS[p.c][0]).toLowerCase().includes(s))&&(!mx||p.p<=mx));
+if(so=='asc')l.sort((a,b)=>a.p-b.p);if(so=='desc')l.sort((a,b)=>b.p-a.p);if(so=='fav')l=l.filter(p=>fav.includes(p.id));
+const u=(o)=>{const n=new URLSearchParams({cat,q:q.get('q')||'',sort:so,max:mx||'',...o});[...n].forEach(([k,v])=>!v&&n.delete(k));return '#/boutique?'+n};
+A(`<section><div class="st"><h1>Boutique</h1><p>${l.length} article${l.length>1?'s':''}</p></div><div class="chips"><a class="${!cat?'on':''}" href="${u({cat:''})}">Tout</a>${Object.entries(CATS).map(([k,v])=>`<a class="${cat==k?'on':''}" href="${u({cat:k})}">${v[0]}</a>`).join('')}</div>
+<div class="bar"><input id="bq" type="search" placeholder="Rechercher…" value="${q.get('q')||''}" style="flex:2;min-width:160px"><select id="bs"><option value="">Trier par</option><option value="asc">Prix croissant</option><option value="desc">Prix décroissant</option></select><select id="bm"><option value="">Tous les prix</option>${[15000,25000,35000,45000].map(v=>`<option value="${v}">Jusqu’à ${fmt(v)}</option>`).join('')}</select></div>
+${l.length?`<div class="grid">${l.map(card).join('')}</div>`:`<div class="empty"><h3>Aucun résultat</h3><p>Essayez d’autres mots-clés ou <a href="#/sur-mesure"><u>demandez une création sur mesure</u></a>.</p></div>`}</section>`);
+$('#bs').value=so;$('#bm').value=mx||'';const go=()=>location.hash=u({q:$('#bq').value,sort:$('#bs').value,max:$('#bm').value});
+$('#bs').onchange=go;$('#bm').onchange=go;$('#bq').onkeydown=e=>{if(e.key=='Enter')go()};$('#bq').onchange=go},
+'/produit'(q,id){const p=P.find(x=>x.id==id);if(!p)return A('<div class="empty"><h2>Produit introuvable</h2><a class="btn" href="#/boutique">Retour boutique</a></div>');
+sel={opt:SIZES[p.c][0],qty:1};
+A(`<div class="pd"><div class="pi"><img src="${pic(p)}" alt="${p.n}">${p.tag?`<span class="tag">${p.tag}</span>`:''}</div><div><small><a href="#/boutique?cat=${p.c}" style="color:var(--m)">← ${CATS[p.c][0]}</a></small><h1>${p.n}</h1><div class="pr">${fmt(p.p)}${p.o?`<s>${fmt(p.o)}</s>`:''}</div><p style="color:var(--m)">${p.d}</p><br><b>${p.c=='tapis'?'Dimensions':'Taille'}</b><div class="opts" id="os">${SIZES[p.c].map((s,i)=>`<button class="${i?'':'on'}" onclick="sel.opt='${s}';document.querySelectorAll('#os button').forEach(b=>b.classList.toggle('on',b.textContent=='${s}'))">${s}</button>`).join('')}</div>
+${p.c=='tapis'?`<label>Prénom / message à personnaliser<input id="nt" placeholder="Ex. : Aïcha"></label><br>`:`<label>Précisions (couleur, mesures…)<input id="nt" placeholder="Facultatif"></label><br>`}
+<div class="row" style="align-items:center"><div class="qty"><button onclick="pq(-1)">−</button><span id="qv">1</span><button onclick="pq(1)">+</button></div><button class="btn" onclick="add('${p.id}',sel.opt,$('#nt').value.trim(),sel.qty)">Ajouter au panier</button><button class="ic" style="border:1px solid var(--c2);color:var(--w)" onclick="tf('${p.id}')">${fav.includes(p.id)?'♥':'♡'}</button></div>
+<p style="margin-top:14px"><a class="btn wa" href="${wal('Bonjour Kad’Boutique, je suis intéressé(e) par : '+p.n+' ('+fmt(p.p)+')')}" target="_blank" rel="noopener">Poser une question sur WhatsApp</a></p>
+<div class="box" style="margin-top:16px;font-size:.9rem;color:var(--m)">🚚 Livraison sous 24 h · 1 500 ou 2 000 FCFA selon la zone<br>💳 Wave, Orange Money ou espèces</div></div></div>
+<section><div class="st"><h2>Vous aimerez aussi</h2></div><div class="grid">${P.filter(x=>x.c==p.c&&x.id!=p.id).slice(0,4).map(card).join('')}</div></section>`)},
+'/favoris'(){const l=P.filter(p=>fav.includes(p.id));A(`<section><div class="st"><h1>Mes favoris</h1></div>${l.length?`<div class="grid">${l.map(card).join('')}</div>`:`<div class="empty"><h3>Aucun favori pour le moment</h3><p>Touchez le ♡ sur un article pour le retrouver ici.</p><br><a class="btn" href="#/boutique">Découvrir la boutique</a></div>`}</section>`)},
+'/sur-mesure'(){A(`<section class="two"><div><span class="sc">Une idée ? On la réalise</span><h1 style="font-size:2.4rem">Création sur mesure</h1><p style="color:var(--m);margin:10px 0">Une pièce qui n’existe nulle part ailleurs, ajustée à votre silhouette et pensée pour votre histoire.</p>${[['1','Vous racontez','Le modèle, les couleurs, l’occasion. Une photo d’inspiration aide beaucoup.'],['2','Nous dessinons','Devis gratuit sous 24 h, choix du tissu, validation des mesures.'],['3','L’atelier réalise','Confection soignée, avec photos d’avancement.'],['4','Nous vous livrons','Livraison à Abidjan, expédition possible ailleurs.']].map(s=>`<div class="box" style="margin-bottom:10px"><b style="color:var(--g);font-size:1.3rem">0${s[0]}</b> <b>${s[1]}</b><br><span style="color:var(--m)">${s[2]}</span></div>`).join('')}</div>
+<div class="box"><h2>Décrivez votre pièce de rêve</h2><form id="fm"><label>Quelle pièce ?<select id="f1"><option>Bazin</option><option>Tunique</option><option>Tapis personnalisé</option><option>Autre</option></select></label><label>Votre nom<input id="f2" required></label><label>Téléphone / WhatsApp<input id="f3" type="tel" placeholder="07 00 00 00 00" required></label><label>Couleurs souhaitées<input id="f4" placeholder="Bordeaux et crème"></label><label>Taille ou mesures<input id="f5" placeholder="M, ou poitrine 90 cm / tapis 80×120"></label><label>Budget<select id="f6"><option>Moins de 15 000 FCFA</option><option>15 000 – 30 000 FCFA</option><option>30 000 – 50 000 FCFA</option><option>Plus de 50 000 FCFA</option></select></label><label>Pour quand ?<input id="f7" placeholder="Avant le 20 décembre"></label><label>Racontez-nous<textarea id="f8" rows="4" placeholder="Occasion, style, inspiration…"></textarea></label><button class="btn wa">Recevoir mon devis gratuit sur WhatsApp</button></form></div></section>`);
+$('#fm').onsubmit=e=>{e.preventDefault();const v=i=>$('#f'+i).value;window.open(wal(`*Demande sur mesure – Kad’Boutique*\nPièce : ${v(1)}\nNom : ${v(2)}\nTél : ${v(3)}\nCouleurs : ${v(4)}\nTaille/mesures : ${v(5)}\nBudget : ${v(6)}\nPour quand : ${v(7)}\nDétails : ${v(8)}`),'_blank')}},
+'/a-propos'(){A(`<div class="pg"><span class="sc">Notre histoire</span><h1>Kad’Boutique, l’élégance à votre portée</h1><img src="/img/logo.png" alt="" style="width:180px;margin:14px auto"><p>Kad’Boutique est née à Abidjan d’une passion : mettre en valeur nos tissus et notre savoir-faire ivoirien. Bazins, tuniques et tapis personnalisés : chaque pièce est choisie ou confectionnée avec exigence.</p><h3>Nos valeurs</h3><ul><li>Qualité : tissus nobles et finitions irréprochables</li><li>Personnalisation : vos goûts, vos mesures, vos couleurs</li><li>Proximité : une équipe qui répond vite sur WhatsApp</li></ul><br><a class="btn" href="#/boutique">Voir la collection</a></div>`)},
+'/avis'(){A(`<section><div class="st"><h1>Avis clients</h1><p>${stars} 5/5 · ${REV.length} avis</p></div><div class="rv">${REV.map(revCard).join('')}</div><p style="text-align:center;margin-top:20px"><a class="btn wa" target="_blank" rel="noopener" href="${wal('Bonjour, je souhaite laisser un avis sur Kad’Boutique.')}">Laisser un avis sur WhatsApp</a></p></section>`)},
+'/contact'(){A(`<div class="pg"><h1>Contact</h1><p>Nous répondons rapidement sur WhatsApp, tous les jours.</p><div class="box" style="margin:16px 0;display:grid;gap:10px"><a class="btn wa" target="_blank" rel="noopener" href="${wal('Bonjour Kad’Boutique !')}">WhatsApp : +225 07 78 55 36 14</a><a class="btn l" href="tel:+2250778553614">Appeler</a><div class="soc" style="color:var(--w)"><a class="pill" href="https://www.instagram.com/kad_boutique_/" target="_blank" rel="noopener">Instagram</a><a class="pill" href="https://www.tiktok.com/@kadboutique" target="_blank" rel="noopener">TikTok</a><a class="pill" href="https://web.facebook.com/kadboutiqueci/" target="_blank" rel="noopener">Facebook</a></div><p>📍 Abidjan, Côte d’Ivoire</p></div></div>`)},
+'/faq'(){const f=[['Quel est le délai de livraison ?','Sous 24 h à Abidjan. Pour les expéditions hors Abidjan, nous confirmons le délai sur WhatsApp.'],['Comment commander ?','Ajoutez vos articles au panier, remplissez vos informations et confirmez : votre commande nous est envoyée sur WhatsApp.'],['Quels moyens de paiement ?','Wave, Orange Money ou espèces à la livraison.'],['Combien coûte la livraison ?','1 500 FCFA ou 2 000 FCFA selon votre zone.'],['Puis-je faire personnaliser un tapis ?','Oui ! Indiquez le prénom, le message et les couleurs. Un devis gratuit vous est envoyé sous 24 h.'],['Faites-vous des expéditions ?','Oui, les expéditions sont possibles. Contactez-nous pour les frais et délais.']];A(`<div class="pg"><h1>Questions fréquentes</h1>${f.map(x=>`<details><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join('')}</div>`)},
+'/livraison'(){A(`<div class="pg"><h1>Livraison</h1><p>Livraison sous 24 h à Abidjan.</p><h3>Tarifs</h3><ul>${ZONES.map(z=>`<li><b>${fmt(z[1])}</b> : ${z[0]}</li>`).join('')}</ul><h3>Paiement</h3><p>Wave, Orange Money ou espèces à la livraison.</p><h3>Expéditions</h3><p>Nous expédions aussi hors d’Abidjan. Écrivez-nous sur WhatsApp pour un devis de livraison.</p></div>`)},
+'/retours'(){A(`<div class="pg"><h1>Échanges &amp; retours</h1><p>Votre satisfaction compte. Si la taille ne convient pas, contactez-nous sur WhatsApp dans les 48 h suivant la réception, avec une photo de l’article.</p><h3>Conditions</h3><ul><li>Article non porté, dans son état d’origine</li><li>Les créations personnalisées (prénom, mesures) ne sont ni échangées ni remboursées, sauf défaut de fabrication</li></ul></div>`)},
+'/entretien'(){A(`<div class="pg"><h1>Entretien</h1><h3>Bazins &amp; tuniques</h3><ul><li>Lavage à la main ou cycle délicat à 30 °C</li><li>Repassage à l’envers à température moyenne</li><li>Séchage à l’ombre pour préserver les couleurs</li></ul><h3>Tapis</h3><ul><li>Aspirez régulièrement, secouez à l’extérieur</li><li>Détachez à l’eau tiède et au savon doux, sans frotter</li><li>Laissez sécher à plat</li></ul></div>`)},
+'/commande'(){if(!cart.length)return A(`<div class="empty"><h2>Votre panier est vide</h2><br><a class="btn" href="#/boutique">Voir la boutique</a></div>`);
+const sb=sub();A(`<section class="two"><div class="box"><h2>Vos informations</h2><form id="co"><label>Nom complet<input id="c1" required></label><label>Téléphone / WhatsApp<input id="c2" type="tel" required placeholder="07 00 00 00 00"></label><label>Zone de livraison<select id="c3">${ZONES.map((z,i)=>`<option value="${i}">${z[0]} : ${fmt(z[1])}</option>`).join('')}</select></label><label>Adresse / repère<input id="c4" required placeholder="Quartier, rue, point de repère"></label><label>Mode de paiement<select id="c5"><option>Wave</option><option>Orange Money</option><option>Espèces à la livraison</option></select></label><label>Note (facultatif)<textarea id="c6" rows="2"></textarea></label><button class="btn wa">Confirmer et envoyer par WhatsApp</button></form></div>
+<div class="box"><h2>Récapitulatif</h2>${cart.map((i,x)=>{const p=P.find(p=>p.id==i.id);return`<div class="ci"><img src="${pic(p)}" alt=""><div><b>${p.n}</b><br><small>${[i.opt,i.note].filter(Boolean).join(' · ')} · x${i.q}</small></div><b>${fmt(p.p*i.q)}</b></div>`}).join('')}<div class="tt"><span>Sous-total</span><span>${fmt(sb)}</span></div><div class="tt"><span>Livraison</span><span id="dl"></span></div><div class="tt b"><span>Total</span><span id="tl"></span></div></div></section>`);
+const up=()=>{const z=ZONES[$('#c3').value][1];$('#dl').textContent=fmt(z);$('#tl').textContent=fmt(sb+z)};$('#c3').onchange=up;up();
+$('#co').onsubmit=e=>{e.preventDefault();const z=ZONES[$('#c3').value],no='KAD-'+Date.now().toString().slice(-6),tot=sb+z[1],v=i=>$('#c'+i).value;
+const lines=cart.map(i=>{const p=P.find(p=>p.id==i.id);return`• ${p.n} ${[i.opt,i.note].filter(Boolean).join(' / ')} x${i.q} = ${fmt(p.p*i.q)}`}).join('\n');
+const msg=`*Nouvelle commande ${no} – Kad’Boutique*\n\n${lines}\n\nSous-total : ${fmt(sb)}\nLivraison : ${fmt(z[1])}\n*Total : ${fmt(tot)}*\n\nClient : ${v(1)}\nTél : ${v(2)}\nZone : ${z[0]}\nAdresse : ${v(4)}\nPaiement : ${v(5)}${v(6)?'\nNote : '+v(6):''}`;
+const url=wal(msg);cart=[];sv('kc',cart);chrome(cur);
+A(`<div class="pg" style="text-align:center"><div style="font-size:3rem">✅</div><h1>Commande ${no} confirmée</h1><p>Merci ${v(1)} ! Pour finaliser, envoyez votre commande sur WhatsApp. Livraison sous 24 h. Paiement : ${v(5)}. Total : <b>${fmt(tot)}</b>.</p><br><a class="btn wa" href="${url}" target="_blank" rel="noopener">Envoyer ma commande sur WhatsApp</a><p style="margin-top:14px"><a href="#/" style="color:var(--w)"><u>Retour à l’accueil</u></a></p></div>`);window.open(url,'_blank');window.scrollTo(0,0)}}
+};
+function route(){const h=location.hash.slice(1)||'/',[pa,qs]=h.split('?'),q=new URLSearchParams(qs||''),seg=pa.split('/'),base='/'+seg[1];cur=pa=='/'?'/':base;
+(pages[base=='/'?'/':base]||pages['/'])(q,seg[2]);chrome(cur);document.title=(base=='/'?'':'')+'Kad’Boutique · L’élégance est à votre portée'}
+addEventListener('hashchange',()=>{route();scrollTo(0,0);$('#sb').classList.remove('o')});
+$('#cbt').onclick=openCart;$('#dbg').onclick=closeCart;$('#sbt').onclick=()=>{$('#sb').classList.toggle('o');$('#si').focus()};
+$('#si').onkeydown=e=>{if(e.key=='Enter')location.hash='#/boutique?q='+encodeURIComponent(e.target.value)};
+route();
+</script></body></html>
