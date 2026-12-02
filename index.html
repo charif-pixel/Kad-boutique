@@ -11,7 +11,7 @@
 <style>
 :root{--w:#6b0f24;--w2:#8a1b38;--g:#c9a24b;--c:#fbf3ef;--c2:#f4e4dd;--t:#2b1218;--m:#7a5a61;--card:#fff;--r:22px}
 @media(prefers-color-scheme:dark){:root{--c:#fbf3ef}}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;overflow-x:hidden;-webkit-text-size-adjust:100%}.two>*,.pd>*,.grid>*,.hero>*,.cta>*{min-width:0}select{max-width:100%;text-overflow:ellipsis}
 body{font-family:'DM Sans',system-ui,sans-serif;background:var(--c);color:var(--t);padding-bottom:86px;line-height:1.55}
 h1,h2,h3{font-family:'Playfair Display',serif;color:var(--w);line-height:1.15}
 .sc{font-family:'Dancing Script',cursive;color:var(--w2);font-size:1.5rem}
@@ -32,7 +32,7 @@ main{max-width:1180px;margin:auto;padding:0 16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--w);color:#fff;padding:13px 24px;border-radius:999px;font-weight:700}
 .btn:hover{background:var(--w2)}.btn.l{background:#fff;color:var(--w);border:1px solid var(--c2)}.btn.wa{background:#1f9d55}
 .hero{display:grid;gap:24px;padding:32px 0;align-items:center}
-.hero .lg{width:min(260px,60vw);margin:auto;filter:drop-shadow(0 12px 30px rgba(107,15,36,.3))}
+.hp{width:100%;max-width:440px;margin:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:28px;box-shadow:0 18px 40px rgba(107,15,36,.25);border:4px solid #fff}
 .hero h1{font-size:clamp(2.2rem,7vw,3.8rem)}.hero p{color:var(--m);margin:12px 0 20px;max-width:520px}
 .row{display:flex;gap:10px;flex-wrap:wrap}.pill{background:#fff;border:1px solid var(--c2);padding:6px 14px;border-radius:999px;font-size:.82rem;color:var(--w)}
 .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;background:#fff;padding:14px;border-radius:var(--r);box-shadow:0 8px 30px rgba(107,15,36,.08);margin:10px 0 30px}
@@ -40,7 +40,7 @@ main{max-width:1180px;margin:auto;padding:0 16px}
 section{padding:26px 0}.st{text-align:center;margin-bottom:22px}.st h2{font-size:clamp(1.7rem,5vw,2.4rem)}.st p{color:var(--m)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .pc{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:0 6px 24px rgba(107,15,36,.07);display:flex;flex-direction:column}
-.pi{position:relative;aspect-ratio:4/5;display:block}.pi img{width:100%;height:100%;object-fit:cover}
+.pi{position:relative;aspect-ratio:4/5;display:block}.pi img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
 .hb{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--w);box-shadow:0 2px 8px #0002}
 .tag{position:absolute;top:10px;left:10px;background:var(--w);color:#fff;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
 .pb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}.pb h3{font-size:1rem}.pr{font-weight:700;color:var(--w2)}.pr s{color:var(--m);font-weight:400;font-size:.85rem;margin-left:6px}
@@ -92,24 +92,28 @@ footer{background:var(--w);color:#f3dfe4;margin-top:40px;padding:36px 16px 20px}
 const WA='2250778553614',$=s=>document.querySelector(s),fmt=n=>n.toLocaleString('fr-FR').replace(/\u202f/g,' ')+' FCFA';
 const CATS={bazins:['Bazins','👗','Bazins riches et brodés, hommes et femmes'],tuniques:['Tuniques','👘','Élégantes, confortables, finitions soignées'],tapis:['Tapis personnalisés','🧶','Votre prénom, vos couleurs, votre style']};
 const P=[
-['bazin-riche-bordeaux','Bazin Riche Bordeaux','bazins',35000,40000,'Best-seller','Bazin riche d’une qualité supérieure, broderies fines au col et aux manches. Coupe soignée, finitions impeccables.','#6b0f24'],
-['bazin-royal-dore','Bazin Royal Doré','bazins',45000,0,'Nouveau','Bazin teinté de reflets dorés, idéal pour mariages et grandes cérémonies. Vendu avec pagne assorti.','#b8892e'],
-['bazin-femme-emeraude','Ensemble Bazin Émeraude','bazins',38000,0,'','Ensemble bazin pour femme : haut brodé et pagne coordonné. Élégance et confort au quotidien.','#14604a'],
-['bazin-homme-prestige','Bazin Homme Prestige','bazins',32000,36000,'','Tenue complète pour homme : boubou, pantalon assorti, broderie au col. Tissu doux qui tombe parfaitement.','#2b3a67'],
-['tunique-brodee-ivoire','Tunique Brodée Ivoire','tuniques',18000,0,'Best-seller','Tunique légère et raffinée, broderies tonales. À porter en toute occasion, du bureau à la fête.','#a58a6a'],
-['tunique-homme-noire','Tunique Homme Noire','tuniques',15000,0,'','Tunique homme au col mao, coupe droite, tissu respirant parfait pour le climat d’Abidjan.','#2b2024'],
-['tunique-wax-sunset','Tunique Wax Sunset','tuniques',16500,19000,'','Tunique en wax aux couleurs chaudes, manches évasées. Pièce vitaminée pour sublimer votre silhouette.','#c4561f'],
-['tunique-femme-prune','Tunique Femme Prune','tuniques',20000,0,'Nouveau','Tunique fluide aux détails dorés, longueur mi-cuisse. Se porte avec pantalon ou jupe.','#5c1a4a'],
-['tapis-prenom','Tapis Prénom Personnalisé','tapis',25000,0,'Sur mesure','Tapis moelleux avec le prénom de votre choix, couleurs au choix. Le cadeau idéal pour une chambre ou un salon.','#8a1b38'],
-['tapis-salon-berbere','Tapis Salon Motif Berbère','tapis',40000,45000,'','Grand tapis de salon aux motifs géométriques, personnalisable dans vos couleurs. Doux et résistant.','#7a5a3a'],
-['tapis-priere','Tapis de Prière Brodé','tapis',12000,0,'','Tapis de prière personnalisé avec prénom ou message brodé. Épais, confortable, livré en coffret.','#2f5d62'],
-['tapis-logo','Tapis Logo / Message','tapis',30000,0,'Sur mesure','Votre logo, votre citation ou votre motif en tapis. Idéal pour boutiques, salons de coiffure et cadeaux.','#3d0814']
-].map(a=>({id:a[0],n:a[1],c:a[2],p:a[3],o:a[4],tag:a[5],d:a[6],col:a[7]}));
+['bazin-vert-pomme','Bazin Riche Vert Pomme','bazins',35000,0,'Nouveau','Bazin riche aux motifs géométriques en relief, d’un vert pomme éclatant. Tissu dense, brillant et agréable à coudre.','#8fb83a','/img/p/bazin-vert-pomme.jpg'],
+['bazin-jaune-or','Bazin Riche Jaune Or','bazins',35000,0,'Best-seller','Bazin riche jaune or aux motifs ronds, très prisé pour les cérémonies. Brillance durable et toucher soyeux.','#c8921f','/img/p/bazin-jaune-or.jpg'],
+['bazin-vert-emeraude','Bazin Riche Vert Émeraude','bazins',35000,0,'','Bazin riche d’un vert profond, aux motifs finement gaufrés. Un classique élégant pour vos plus belles tenues.','#14604a','/img/p/bazin-vert-emeraude.jpg'],
+['bazin-bleu-royal','Bazin Riche Bleu Royal','bazins',35000,0,'Best-seller','Bazin riche bleu royal, éclat intense et tombé impeccable. Parfait pour boubous, ensembles et grandes occasions.','#1f3fa8','/img/p/bazin-bleu-royal.jpg'],
+['bazin-turquoise','Bazin Riche Turquoise','bazins',35000,0,'','Bazin riche turquoise clair, doux et lumineux. Idéal pour des tenues fraîches et raffinées.','#4fb8c4','/img/p/bazin-turquoise.jpg'],
+['bazin-rouge','Bazin Riche Rouge Écarlate','bazins',35000,0,'Nouveau','Bazin riche rouge éclatant aux motifs en relief. Une couleur forte pour se faire remarquer avec élégance.','#c4281c','/img/p/bazin-rouge.jpg'],
+['tunique-bleu-ciel','Ensemble Tunique Bleu Ciel','tuniques',20000,0,'Best-seller','Ensemble tunique et pantalon bleu ciel, avec empiècement bleu marine. Coupe moderne, confortable toute la journée.','#6f93bd','/img/p/tunique-bleu-ciel.jpg'],
+['tunique-chocolat','Ensemble Tunique Chocolat','tuniques',20000,0,'','Ensemble tunique et pantalon chocolat, col mao et fine broderie au plastron. Sobre et distingué.','#4a3a33','/img/p/tunique-chocolat.jpg'],
+['tunique-gris-perle','Ensemble Tunique Gris Perle','tuniques',20000,0,'','Ensemble tunique et pantalon gris perle, broderie noire élégante au col. Parfait du bureau aux sorties.','#8a8f94','/img/p/tunique-gris-perle.jpg'],
+['tunique-caramel','Tunique Caramel Brodée','tuniques',20000,0,'Nouveau','Tunique caramel chaleureuse, broderie dorée au plastron. Une allure soignée pour les fêtes et le vendredi.','#b9651f','/img/p/tunique-caramel.jpg'],
+['tunique-anthracite','Ensemble Tunique Anthracite','tuniques',20000,0,'','Ensemble tunique et pantalon gris anthracite, finitions dorées au col. Élégance discrète et coupe droite.','#3b3b42','/img/p/tunique-anthracite.jpg'],
+['tunique-rose-poudre','Ensemble Tunique Rose Poudré','tuniques',20000,0,'','Ensemble tunique et pantalon rose poudré, broderie fine. Une couleur originale pour les hommes qui osent.','#d59a8e','/img/p/tunique-rose.jpg'],
+['tapis-gris-dore','Tapis de Prière Gris Brodé Doré','tapis',12000,0,'Sur mesure','Tapis de prière gris épais et moelleux, à franges, avec votre message et votre prénom brodés en doré.','#6b6b73','/img/p/tapis-gris-dore.jpg'],
+['tapis-noir-prenom','Tapis de Prière Noir Prénom','tapis',12000,0,'Best-seller','Tapis de prière noir velouté avec votre prénom brodé en doré. Livré en coffret, idéal en cadeau.','#1a1a1f','/img/p/tapis-noir-prenom.jpg'],
+['tapis-maman','Tapis de Prière « Je t’aime maman »','tapis',12000,0,'Cadeau','Tapis de prière à message personnalisé pour maman, motif lumineux et brodé. Un cadeau plein d’émotion.','#2b2024','/img/p/tapis-maman.jpg'],
+['tapis-ramadan','Tapis de Prière Ramadan','tapis',12000,0,'Ramadan','Tapis de prière gris avec votre souhait de Ramadan et votre nom brodés en doré. Parfait à offrir.','#7a7a82','/img/p/tapis-ramadan.jpg']
+].map(a=>({id:a[0],n:a[1],c:a[2],p:a[3],o:a[4],tag:a[5],d:a[6],col:a[7],img:a[8]}));
 const ZONES=[['Cocody, Plateau, Marcory, Treichville, Koumassi, Port-Bouët',1500],['Yopougon, Abobo, Adjamé, Attécoubé, Bingerville, Anyama, Songon',2000],['Expédition hors Abidjan (frais confirmés sur WhatsApp)',2000]];
-const SIZES={bazins:['S','M','L','XL','XXL','Sur mesure'],tuniques:['S','M','L','XL','XXL'],tapis:['60×90 cm','80×120 cm','120×170 cm','160×230 cm','Autre (à préciser)']};
+const SIZES={bazins:['Tissu seul','Confection sur mesure'],tuniques:['S','M','L','XL','XXL'],tapis:['Format standard']};
 const REV=[['Aïcha Kouamé','Cocody','Mon bazin est juste magnifique 😍❤️ La qualité du tissu, les finitions, tout est impeccable. Je suis vraiment satisfaite de mon achat !'],['Yao Konan','Yopougon','J’ai reçu ma tunique et franchement, elle est encore plus belle en réalité ! Très bonne qualité et très belle finition. Merci beaucoup 🥰👏🏽'],['Fatoumata Coulibaly','Abobo','Mon tapis personnalisé est magnifique ! Le rendu est exactement dans le style que je voulais. Très beau travail, je recommande 😍❤️'],['Grâce N’Dri','Marcory','Le sac à main est trop beau 😍🥰 Il est élégant, pratique et de très bonne qualité. Je suis totalement satisfaite !'],['Ibrahim Bamba','Koumassi','J’ai commandé une tunique et je suis vraiment satisfait. La qualité est au rendez-vous, le modèle est classe et la taille est parfaite. Je vais encore commander ! 🔥']];
 const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-let cart=ld('kc',[]),fav=ld('kf',[]),sel={};
+let cart=ld('kc',[]),fav=ld('kf',[]),sel={};cart=cart.filter(i=>P.some(p=>p.id==i.id));fav=fav.filter(i=>P.some(p=>p.id==i));
 const img=p=>{const s=`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='${p.col}'/><stop offset='1' stop-color='#1a0309'/></linearGradient></defs><rect width='400' height='500' fill='url(#g)'/><circle cx='200' cy='210' r='96' fill='none' stroke='#c9a24b' stroke-width='3'/><text x='200' y='238' font-size='80' text-anchor='middle' fill='#c9a24b' font-family='cursive'>${p.n[0]}</text><text x='200' y='400' font-size='22' text-anchor='middle' fill='#fff' opacity='.85' font-family='serif'>Kad’Boutique</text></svg>`;return 'data:image/svg+xml,'+encodeURIComponent(s)};
 const pic=p=>p.img||img(p);
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('o');setTimeout(()=>t.classList.remove('o'),1800)};
@@ -131,7 +135,7 @@ const A=h=>$('#app').innerHTML=h;
 const stars='<span class="s">★★★★★</span>';
 const revCard=r=>`<div class="rc">${stars} <b>${r[0]}</b><br><small>📍 ${r[1]}</small><q>« ${r[2]} »</q></div>`;
 const pages={
-'/'(){A(`<section class="hero"><div><span class="sc">L’élégance est à votre portée</span><h1>Bazins, tuniques &amp; tapis qui vous ressemblent</h1><p>Des pièces choisies avec soin à Abidjan. Commandez en quelques clics, nous vous livrons sous 24 h.</p><div class="row"><a class="btn" href="#/boutique">Découvrir la boutique →</a><a class="btn l" href="#/sur-mesure">✂️ Mon tapis sur mesure</a></div><div class="row" style="margin-top:16px"><span class="pill">Livré sous 24 h</span><span class="pill">Wave · Orange Money</span><span class="pill">Qualité premium</span></div></div><img class="lg" src="/img/logo.png" alt="Kad’Boutique"></section>
+'/'(){A(`<section class="hero"><div><span class="sc">L’élégance est à votre portée</span><h1>Bazins, tuniques &amp; tapis qui vous ressemblent</h1><p>Des pièces choisies avec soin à Abidjan. Commandez en quelques clics, nous vous livrons sous 24 h.</p><div class="row"><a class="btn" href="#/boutique">Découvrir la boutique →</a><a class="btn l" href="#/sur-mesure">✂️ Mon tapis sur mesure</a></div><div class="row" style="margin-top:16px"><span class="pill">Livré sous 24 h</span><span class="pill">Wave · Orange Money</span><span class="pill">Qualité premium</span></div></div><img class="hp" src="/img/p/hero.jpg" alt="Tunique Kad’Boutique" fetchpriority="high"></section>
 <div class="cats">${Object.entries(CATS).map(([k,v])=>`<a href="#/boutique?cat=${k}"><b>${v[1]}</b>${v[0]}</a>`).join('')}</div>
 <section><div class="st"><h2>Nos créations</h2><p>Les pièces que nos clients s’arrachent cette saison</p></div><div class="grid">${P.filter(p=>p.tag).slice(0,4).map(card).join('')}</div><p style="text-align:center;margin-top:20px"><a class="btn l" href="#/boutique">Voir toute la collection</a></p></section>
 <section><div class="st"><h2>Pourquoi choisir Kad’Boutique ?</h2></div><div class="feat"><div><b>Qualité premium</b><span>Tissus nobles, finitions soignées, faits pour durer.</span></div><div><b>Sur mesure</b><span>Votre taille, vos couleurs, votre prénom sur vos tapis.</span></div><div><b>Livraison 24 h</b><span>Partout à Abidjan, expédition possible ailleurs.</span></div><div><b>Paiement simple</b><span>Wave, Orange Money ou espèces à la livraison.</span></div></div></section>
@@ -149,7 +153,7 @@ $('#bs').value=so;$('#bm').value=mx||'';const go=()=>location.hash=u({q:$('#bq')
 $('#bs').onchange=go;$('#bm').onchange=go;$('#bq').onkeydown=e=>{if(e.key=='Enter')go()};$('#bq').onchange=go},
 '/produit'(q,id){const p=P.find(x=>x.id==id);if(!p)return A('<div class="empty"><h2>Produit introuvable</h2><a class="btn" href="#/boutique">Retour boutique</a></div>');
 sel={opt:SIZES[p.c][0],qty:1};
-A(`<div class="pd"><div class="pi"><img src="${pic(p)}" alt="${p.n}">${p.tag?`<span class="tag">${p.tag}</span>`:''}</div><div><small><a href="#/boutique?cat=${p.c}" style="color:var(--m)">← ${CATS[p.c][0]}</a></small><h1>${p.n}</h1><div class="pr">${fmt(p.p)}${p.o?`<s>${fmt(p.o)}</s>`:''}</div><p style="color:var(--m)">${p.d}</p><br><b>${p.c=='tapis'?'Dimensions':'Taille'}</b><div class="opts" id="os">${SIZES[p.c].map((s,i)=>`<button class="${i?'':'on'}" onclick="sel.opt='${s}';document.querySelectorAll('#os button').forEach(b=>b.classList.toggle('on',b.textContent=='${s}'))">${s}</button>`).join('')}</div>
+A(`<div class="pd"><div class="pi"><img src="${pic(p)}" alt="${p.n}">${p.tag?`<span class="tag">${p.tag}</span>`:''}</div><div><small><a href="#/boutique?cat=${p.c}" style="color:var(--m)">← ${CATS[p.c][0]}</a></small><h1>${p.n}</h1><div class="pr">${fmt(p.p)}${p.o?`<s>${fmt(p.o)}</s>`:''}</div><p style="color:var(--m)">${p.d}</p><br><b>${p.c=='tapis'?'Format':p.c=='bazins'?'Option':'Taille'}</b><div class="opts" id="os">${SIZES[p.c].map((s,i)=>`<button class="${i?'':'on'}" onclick="sel.opt='${s}';document.querySelectorAll('#os button').forEach(b=>b.classList.toggle('on',b.textContent=='${s}'))">${s}</button>`).join('')}</div>
 ${p.c=='tapis'?`<label>Prénom / message à personnaliser<input id="nt" placeholder="Ex. : Aïcha"></label><br>`:`<label>Précisions (couleur, mesures…)<input id="nt" placeholder="Facultatif"></label><br>`}
 <div class="row" style="align-items:center"><div class="qty"><button onclick="pq(-1)">−</button><span id="qv">1</span><button onclick="pq(1)">+</button></div><button class="btn" onclick="add('${p.id}',sel.opt,$('#nt').value.trim(),sel.qty)">Ajouter au panier</button><button class="ic" style="border:1px solid var(--c2);color:var(--w)" onclick="tf('${p.id}')">${fav.includes(p.id)?'♥':'♡'}</button></div>
 <p style="margin-top:14px"><a class="btn wa" href="${wal('Bonjour Kad’Boutique, je suis intéressé(e) par : '+p.n+' ('+fmt(p.p)+')')}" target="_blank" rel="noopener">Poser une question sur WhatsApp</a></p>
